@@ -1,0 +1,854 @@
+{
+  "biquinis": [
+    {
+      "sku": "BIQ-001",
+      "old_id": "b1",
+      "name": "BIQUÍNI 01",
+      "image": "biquini 1.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-002",
+      "old_id": "b2",
+      "name": "BIQUÍNI 02",
+      "image": "biquini 2.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-003",
+      "old_id": "b3",
+      "name": "BIQUÍNI 03",
+      "image": "biquini 3.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-004",
+      "old_id": "b4",
+      "name": "BIQUÍNI 04",
+      "image": "biquini 4.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-005",
+      "old_id": "b5",
+      "name": "BIQUÍNI 05",
+      "image": "biquini 5.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-006",
+      "old_id": "b6",
+      "name": "BIQUÍNI 06",
+      "image": "biquini 6.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-007",
+      "old_id": "b7",
+      "name": "BIQUÍNI 07",
+      "image": "biquini 7.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-008",
+      "old_id": "b8",
+      "name": "BIQUÍNI 08",
+      "image": "biquini 8.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-009",
+      "old_id": "b9",
+      "name": "BIQUÍNI 09",
+      "image": "biquini 9.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-010",
+      "old_id": "b10",
+      "name": "BIQUÍNI 10",
+      "image": "biquini 10.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-011",
+      "old_id": "b11",
+      "name": "BIQUÍNI 11",
+      "image": "biquini 11.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-012",
+      "old_id": "b12",
+      "name": "BIQUÍNI 12",
+      "image": "biquini 12.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-013",
+      "old_id": "b13",
+      "name": "BIQUÍNI 13",
+      "image": "biquini 13.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-014",
+      "old_id": "b14",
+      "name": "BIQUÍNI 14",
+      "image": "biquini 14.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-015",
+      "old_id": "b15",
+      "name": "BIQUÍNI 15",
+      "image": "biquini 15.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-016",
+      "old_id": "b16",
+      "name": "BIQUÍNI 16",
+      "image": "biquini 16.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-017",
+      "old_id": "b17",
+      "name": "BIQUÍNI 17",
+      "image": "biquini 17.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-018",
+      "old_id": "b18",
+      "name": "BIQUÍNI 18",
+      "image": "biquini 18.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-019",
+      "old_id": "b19",
+      "name": "BIQUÍNI 19",
+      "image": "biquini 19.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-020",
+      "old_id": "b20",
+      "name": "BIQUÍNI 20",
+      "image": "biquini 20.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-021",
+      "old_id": "b21",
+      "name": "BIQUÍNI 21",
+      "image": "biquini 21.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-022",
+      "old_id": "b22",
+      "name": "BIQUÍNI 22",
+      "image": "biquini 22.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-023",
+      "old_id": "b23",
+      "name": "BIQUÍNI 23",
+      "image": "biquini 23.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-024",
+      "old_id": "b24",
+      "name": "BIQUÍNI 24",
+      "image": "biquini 24.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-025",
+      "old_id": "b25",
+      "name": "BIQUÍNI 25",
+      "image": "biquini 25.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-026",
+      "old_id": "b26",
+      "name": "BIQUÍNI 26",
+      "image": "biquini 26.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-027",
+      "old_id": "b27",
+      "name": "BIQUÍNI 27",
+      "image": "biquini 27.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-028",
+      "old_id": "b28",
+      "name": "BIQUÍNI 28",
+      "image": "biquini 28.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-029",
+      "old_id": "b29",
+      "name": "BIQUÍNI 29",
+      "image": "biquini 29.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-030",
+      "old_id": "b30",
+      "name": "BIQUÍNI 30",
+      "image": "biquini 30.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-031",
+      "old_id": "b31",
+      "name": "BIQUÍNI 31",
+      "image": "biquini 31.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-032",
+      "old_id": "b32",
+      "name": "BIQUÍNI 32",
+      "image": "biquini 32.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-033",
+      "old_id": "b33",
+      "name": "BIQUÍNI 33",
+      "image": "biquini 33.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-034",
+      "old_id": "b34",
+      "name": "BIQUÍNI 34",
+      "image": "biquini 34.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-035",
+      "old_id": "b35",
+      "name": "BIQUÍNI 35",
+      "image": "biquini 35.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-036",
+      "old_id": "b36",
+      "name": "BIQUÍNI 36",
+      "image": "biquini 36.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-037",
+      "old_id": "b37",
+      "name": "BIQUÍNI 37",
+      "image": "biquini 37.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-038",
+      "old_id": "b38",
+      "name": "BIQUÍNI 38",
+      "image": "biquini 38.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-039",
+      "old_id": "b39",
+      "name": "BIQUÍNI 39",
+      "image": "biquini 39.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-040",
+      "old_id": "b40",
+      "name": "BIQUÍNI 40",
+      "image": "biquini 40.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-041",
+      "old_id": "b41",
+      "name": "BIQUÍNI 41",
+      "image": "biquini 41.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-042",
+      "old_id": "b42",
+      "name": "BIQUÍNI 42",
+      "image": "biquini 42.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-043",
+      "old_id": "b43",
+      "name": "BIQUÍNI 43",
+      "image": "biquini 43.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-044",
+      "old_id": "b44",
+      "name": "BIQUÍNI 44",
+      "image": "biquini 44.png",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-045",
+      "old_id": "b45",
+      "name": "BIQUÍNI 45",
+      "image": "biquini 45.jpg",
+      "category": "Biquíni Adulto"
+    },
+    {
+      "sku": "BIQ-046",
+      "old_id": "b46",
+      "name": "BIQUÍNI 46",
+      "image": "biquini 46.jpg",
+      "category": "Biquíni Adulto"
+    }
+  ],
+  "maios": [
+    {
+      "sku": "MAI-001",
+      "old_id": "m1",
+      "name": "MAIÔ 01",
+      "image": "maio 1.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-002",
+      "old_id": "m2",
+      "name": "MAIÔ 02",
+      "image": "maio 2.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-003",
+      "old_id": "m3",
+      "name": "MAIÔ 03",
+      "image": "maio 3.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-004",
+      "old_id": "m4",
+      "name": "MAIÔ 04",
+      "image": "maio 4.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-005",
+      "old_id": "m5",
+      "name": "MAIÔ 05",
+      "image": "maio 5.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-006",
+      "old_id": "m6",
+      "name": "MAIÔ 06",
+      "image": "maio 6.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-007",
+      "old_id": "m7",
+      "name": "MAIÔ 07",
+      "image": "maio 7.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-008",
+      "old_id": "m8",
+      "name": "MAIÔ 08",
+      "image": "maio 8.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-009",
+      "old_id": "m9",
+      "name": "MAIÔ 09",
+      "image": "maio 9.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-010",
+      "old_id": "m10",
+      "name": "MAIÔ 10",
+      "image": "maio 10.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-011",
+      "old_id": "m11",
+      "name": "MAIÔ 11",
+      "image": "maio 11.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-012",
+      "old_id": "m12",
+      "name": "MAIÔ 12",
+      "image": "maio 12.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-013",
+      "old_id": "m13",
+      "name": "MAIÔ 13",
+      "image": "maio 13.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-014",
+      "old_id": "m14",
+      "name": "MAIÔ 14",
+      "image": "maio 14.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-015",
+      "old_id": "m15",
+      "name": "MAIÔ 15",
+      "image": "maio 15.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-016",
+      "old_id": "m16",
+      "name": "MAIÔ 16",
+      "image": "maio 16.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-017",
+      "old_id": "m17",
+      "name": "MAIÔ 17",
+      "image": "maio 17.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-018",
+      "old_id": "m18",
+      "name": "MAIÔ 18",
+      "image": "maio 18.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-019",
+      "old_id": "m19",
+      "name": "MAIÔ 19",
+      "image": "maio 19.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-020",
+      "old_id": "m20",
+      "name": "MAIÔ 20",
+      "image": "maio 20.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-021",
+      "old_id": "m21",
+      "name": "MAIÔ 21",
+      "image": "Maio 21.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-022",
+      "old_id": "m22",
+      "name": "MAIÔ 22",
+      "image": "maio 22.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-023",
+      "old_id": "m23",
+      "name": "MAIÔ 23",
+      "image": "maio 23.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-024",
+      "old_id": "m24",
+      "name": "MAIÔ 24",
+      "image": "maio 24.png",
+      "category": "Maiô Adulto"
+    },
+    {
+      "sku": "MAI-025",
+      "old_id": "m-hover-azul",
+      "name": "MAIÔ AZUL",
+      "image": "hover image swap/hover maio azul1.png",
+      "category": "Maiô Adulto (Hover Variant)"
+    },
+    {
+      "sku": "MAI-026",
+      "old_id": "m-hover-azul-escuro",
+      "name": "MAIÔ AZUL ESCURO",
+      "image": "hover image swap/hover maio azul escuro1.png",
+      "category": "Maiô Adulto (Hover Variant)"
+    },
+    {
+      "sku": "MAI-027",
+      "old_id": "m-hover-branco",
+      "name": "MAIÔ BRANCO",
+      "image": "hover image swap/hover maio branco1.png",
+      "category": "Maiô Adulto (Hover Variant)"
+    },
+    {
+      "sku": "MAI-028",
+      "old_id": "m-hover-rosa",
+      "name": "MAIÔ ROSA",
+      "image": "hover image swap/hover maio rosa1.png",
+      "category": "Maiô Adulto (Hover Variant)"
+    },
+    {
+      "sku": "MAI-029",
+      "old_id": "m-hover-azul-laranja",
+      "name": "MAIÔ AZUL COR LARANJA",
+      "image": "hover image swap/hover maio azul cor laranja).png",
+      "category": "Maiô Adulto (Hover Variant)"
+    }
+  ],
+  "saidas": [
+    {
+      "sku": "SDB-001",
+      "old_id": "s1",
+      "name": "SAÍDA DE BANHO ELEGANTE",
+      "image": "saida 1.png",
+      "category": "Saída de Banho"
+    },
+    {
+      "sku": "SDB-002",
+      "old_id": "s2",
+      "name": "SAÍDA DE BANHO TROPICAL",
+      "image": "saida 2.png",
+      "category": "Saída de Banho"
+    },
+    {
+      "sku": "SDB-003",
+      "old_id": "s3",
+      "name": "SAÍDA DE BANHO BOHO",
+      "image": "saida 3.png",
+      "category": "Saída de Banho"
+    },
+    {
+      "sku": "SDB-004",
+      "old_id": "s4",
+      "name": "SAÍDA DE BANHO MODERNA",
+      "image": "saida 4.png",
+      "category": "Saída de Banho"
+    },
+    {
+      "sku": "SDB-005",
+      "old_id": "s5",
+      "name": "SAÍDA DE BANHO CLÁSSICA",
+      "image": "saida 5.png",
+      "category": "Saída de Banho"
+    },
+    {
+      "sku": "SDB-006",
+      "old_id": "s6",
+      "name": "SAÍDA DE BANHO LUXO",
+      "image": "saida 6.png",
+      "category": "Saída de Banho"
+    },
+    {
+      "sku": "SDB-007",
+      "old_id": "s7",
+      "name": "SAÍDA DE BANHO VERÃO",
+      "image": "saida 7.png",
+      "category": "Saída de Banho"
+    },
+    {
+      "sku": "SDB-008",
+      "old_id": "s8",
+      "name": "SAÍDA DE BANHO CHIC",
+      "image": "saida 8.png",
+      "category": "Saída de Banho"
+    },
+    {
+      "sku": "SDB-009",
+      "old_id": "s9",
+      "name": "SAÍDA DE BANHO PREMIUM",
+      "image": "saida 9.png",
+      "category": "Saída de Banho"
+    }
+  ],
+  "infantil": {
+    "biquinis": [
+      {
+        "sku": "INF-BIQ-001",
+        "old_id": "inf1",
+        "name": "BIQUÍNI INFANTIL COLORIDO",
+        "image": "infantil 1.png",
+        "category": "INF BIQ"
+      },
+      {
+        "sku": "INF-BIQ-002",
+        "old_id": "inf3",
+        "name": "BIQUÍNI INFANTIL FLORAL",
+        "image": "infantil 3.png",
+        "category": "INF BIQ"
+      },
+      {
+        "sku": "INF-BIQ-003",
+        "old_id": "inf6",
+        "name": "BIQUÍNI INFANTIL FRUTAS",
+        "image": "infantil 6.png",
+        "category": "INF BIQ"
+      },
+      {
+        "sku": "INF-BIQ-004",
+        "old_id": "inf9",
+        "name": "BIQUÍNI INFANTIL LISTRADO",
+        "image": "infantil 9.png",
+        "category": "INF BIQ"
+      },
+      {
+        "sku": "INF-BIQ-005",
+        "old_id": "inf12",
+        "name": "BIQUÍNI INFANTIL ESTRELAS",
+        "image": "infantil 12.png",
+        "category": "INF BIQ"
+      },
+      {
+        "sku": "INF-BIQ-006",
+        "old_id": "inf15",
+        "name": "BIQUÍNI INFANTIL MERMAID",
+        "image": "infantil 15.png",
+        "category": "INF BIQ"
+      },
+      {
+        "sku": "INF-BIQ-007",
+        "old_id": "inf18",
+        "name": "BIQUÍNI INFANTIL BOHO",
+        "image": "infantil 18.png",
+        "category": "INF BIQ"
+      },
+      {
+        "sku": "INF-BIQ-008",
+        "old_id": "inf21",
+        "name": "BIQUÍNI INFANTIL HOLOGRÁFICO",
+        "image": "infantil 21.png",
+        "category": "INF BIQ"
+      },
+      {
+        "sku": "INF-BIQ-009",
+        "old_id": "inf24",
+        "name": "BIQUÍNI INFANTIL VINTAGE",
+        "image": "infantil 24.png",
+        "category": "INF BIQ"
+      },
+      {
+        "sku": "INF-BIQ-010",
+        "old_id": "inf27",
+        "name": "BIQUÍNI INFANTIL NEON",
+        "image": "infantil 27.png",
+        "category": "INF BIQ"
+      },
+      {
+        "sku": "INF-BIQ-011",
+        "old_id": "inf30",
+        "name": "BIQUÍNI INFANTIL GLITTER",
+        "image": "infantil 30.png",
+        "category": "INF BIQ"
+      }
+    ],
+    "maios": [
+      {
+        "sku": "INF-MAI-001",
+        "old_id": "inf2",
+        "name": "MAIÔ INFANTIL TROPICAL",
+        "image": "infantil 2.png",
+        "category": "INF MAI"
+      },
+      {
+        "sku": "INF-MAI-002",
+        "old_id": "inf4",
+        "name": "MAIÔ INFANTIL UNICÓRNIO",
+        "image": "infantil 4.png",
+        "category": "INF MAI"
+      },
+      {
+        "sku": "INF-MAI-003",
+        "old_id": "inf7",
+        "name": "MAIÔ INFANTIL ARCO-ÍRIS",
+        "image": "infantil 7.png",
+        "category": "INF MAI"
+      },
+      {
+        "sku": "INF-MAI-004",
+        "old_id": "inf10",
+        "name": "MAIÔ INFANTIL FLAMINGO",
+        "image": "infantil 10.png",
+        "category": "INF MAI"
+      },
+      {
+        "sku": "INF-MAI-005",
+        "old_id": "inf13",
+        "name": "MAIÔ INFANTIL POLKA DOT",
+        "image": "infantil 13.png",
+        "category": "INF MAI"
+      },
+      {
+        "sku": "INF-MAI-006",
+        "old_id": "inf16",
+        "name": "MAIÔ INFANTIL SUNSHINE",
+        "image": "infantil 16.png",
+        "category": "INF MAI"
+      },
+      {
+        "sku": "INF-MAI-007",
+        "old_id": "inf19",
+        "name": "MAIÔ INFANTIL CANDY",
+        "image": "infantil 19.png",
+        "category": "INF MAI"
+      },
+      {
+        "sku": "INF-MAI-008",
+        "old_id": "inf22",
+        "name": "MAIÔ INFANTIL RAINBOW",
+        "image": "infantil 22.png",
+        "category": "INF MAI"
+      },
+      {
+        "sku": "INF-MAI-009",
+        "old_id": "inf25",
+        "name": "MAIÔ INFANTIL PRINCESS",
+        "image": "infantil 25.png",
+        "category": "INF MAI"
+      },
+      {
+        "sku": "INF-MAI-010",
+        "old_id": "inf28",
+        "name": "MAIÔ INFANTIL BUTTERFLY",
+        "image": "infantil 28.png",
+        "category": "INF MAI"
+      },
+      {
+        "sku": "INF-MAI-011",
+        "old_id": "inf31",
+        "name": "MAIÔ INFANTIL MAGIC",
+        "image": "infantil 31.png",
+        "category": "INF MAI"
+      }
+    ],
+    "outros": [
+      {
+        "sku": "INF-UV-001",
+        "old_id": "inf5",
+        "name": "CONJUNTO INFANTIL SEREIA",
+        "image": "infantil 5.png",
+        "category": "INF UV"
+      },
+      {
+        "sku": "INF-UV-002",
+        "old_id": "inf8",
+        "name": "SAÍDA INFANTIL BORBOLETA",
+        "image": "infantil 8.png",
+        "category": "INF UV"
+      },
+      {
+        "sku": "INF-UV-003",
+        "old_id": "inf11",
+        "name": "CONJUNTO INFANTIL CORAL",
+        "image": "infantil 11.png",
+        "category": "INF UV"
+      },
+      {
+        "sku": "INF-UV-004",
+        "old_id": "inf14",
+        "name": "SAÍDA INFANTIL TROPICAL",
+        "image": "infantil 14.png",
+        "category": "INF UV"
+      },
+      {
+        "sku": "INF-UV-005",
+        "old_id": "inf17",
+        "name": "CONJUNTO INFANTIL OCEANO",
+        "image": "infantil 17.png",
+        "category": "INF UV"
+      },
+      {
+        "sku": "INF-UV-006",
+        "old_id": "inf20",
+        "name": "SAÍDA INFANTIL SUMMER",
+        "image": "infantil 20.png",
+        "category": "INF UV"
+      },
+      {
+        "sku": "INF-UV-007",
+        "old_id": "inf23",
+        "name": "CONJUNTO INFANTIL BEACH",
+        "image": "infantil 23.png",
+        "category": "INF UV"
+      },
+      {
+        "sku": "INF-UV-008",
+        "old_id": "inf26",
+        "name": "SAÍDA INFANTIL FLOWER",
+        "image": "infantil 26.png",
+        "category": "INF UV"
+      },
+      {
+        "sku": "INF-UV-009",
+        "old_id": "inf29",
+        "name": "CONJUNTO INFANTIL HAWAII",
+        "image": "infantil 29.png",
+        "category": "INF UV"
+      },
+      {
+        "sku": "INF-UV-010",
+        "old_id": "inf32",
+        "name": "SAÍDA INFANTIL SUNSET",
+        "image": "infantil 32.png",
+        "category": "INF UV"
+      },
+      {
+        "sku": "INF-UV-011",
+        "old_id": "inf33",
+        "name": "CONJUNTO INFANTIL PARADISE",
+        "image": "infantil 33.png",
+        "category": "INF UV"
+      }
+    ]
+  },
+  "summary": {
+    "total_products": 117,
+    "by_prefix": {
+      "BIQ": 46,
+      "MAI": 29,
+      "SDB": 9,
+      "INF-BIQ": 11,
+      "INF-MAI": 11,
+      "INF-UV": 11
+    },
+    "breakdown": {
+      "biquinis_adulto": 46,
+      "maios_adulto": 29,
+      "saidas_banho": 9,
+      "infantil_biquinis": 11,
+      "infantil_maios": 11,
+      "infantil_outros": 11
+    }
+  }
+}

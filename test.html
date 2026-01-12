@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste - Corais Maritimus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body class="bg-gray-100">
+    
+    <header class="bg-blue-500 text-white p-4">
+        <h1 class="text-2xl">Teste de Carregamento</h1>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <section class="bg-white p-8 rounded-lg shadow-lg mb-8">
+            <h2 class="text-3xl font-bold mb-4">Seção 1 - Hero</h2>
+            <p class="text-gray-600">Esta é a primeira seção do site.</p>
+        </section>
+
+        <section class="bg-blue-50 p-8 rounded-lg shadow-lg mb-8">
+            <h2 class="text-3xl font-bold mb-4">Seção 2 - Produtos</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-white p-4 rounded">Produto 1</div>
+                <div class="bg-white p-4 rounded">Produto 2</div>
+                <div class="bg-white p-4 rounded">Produto 3</div>
+            </div>
+        </section>
+
+        <section class="bg-green-50 p-8 rounded-lg shadow-lg mb-8">
+            <h2 class="text-3xl font-bold mb-4">Seção 3 - Sobre</h2>
+            <p class="text-gray-600">Esta é a terceira seção do site.</p>
+        </section>
+
+        <section class="bg-yellow-50 p-8 rounded-lg shadow-lg mb-8">
+            <h2 class="text-3xl font-bold mb-4">Seção 4 - Contato</h2>
+            <p class="text-gray-600">Esta é a quarta seção do site.</p>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white p-4 text-center">
+        <p>&copy; 2025 Teste Corais Maritimus</p>
+    </footer>
+
+    <script>
+        console.log('🚀 Página de teste carregada!');
+        console.log('Tailwind funcionando:', !!document.querySelector('.container'));
+        console.log('Lucide disponível:', typeof lucide !== 'undefined');
+        
+        // Teste de ícones Lucide
+        if (typeof lucide !== 'undefined') {
+            lucide.createIcons();
+            console.log('✅ Lucide inicializado');
+        }
+    </script>
+
+</body>
+</html>
