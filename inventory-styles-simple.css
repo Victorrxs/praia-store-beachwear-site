@@ -1,0 +1,406 @@
+/* ========================================
+   ESTILOS: Sistema de Reserva e Timers
+   ======================================== */
+
+/* Container do timer - alinhado logo abaixo do item */
+.reservation-timer-container {
+    width: 100%;
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid rgba(139, 115, 85, 0.15);
+}
+
+/* Timer - Estilo base */
+.reservation-timer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Timer ativo - estado normal (azul suave) */
+.reservation-timer.active {
+    background: rgba(59, 130, 246, 0.08);
+    color: #1e40af;
+}
+
+/* Timer warning - menos de 1 minuto (laranja) */
+.reservation-timer.warning {
+    background: rgba(249, 115, 22, 0.12);
+    color: #c2410c;
+    animation: pulse-warning 2s ease-in-out infinite;
+}
+
+/* Timer critical - menos de 30 segundos (vermelho) */
+.reservation-timer.critical {
+    background: rgba(239, 68, 68, 0.15);
+    color: #991b1b;
+    animation: pulse-critical 1s ease-in-out infinite;
+}
+
+/* Timer expirado */
+.reservation-timer.expired {
+    background: rgba(156, 163, 175, 0.1);
+    color: #6b7280;
+    opacity: 0.7;
+}
+
+/* Ícones do timer */
+.timer-icon {
+    font-size: 1rem;
+    line-height: 1;
+}
+
+/* Label "Reservado por:" */
+.timer-label {
+    font-size: 0.75rem;
+    font-weight: 400;
+    opacity: 0.8;
+    letter-spacing: 0.02em;
+}
+
+/* Countdown - MM:SS */
+.timer-countdown {
+    font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Fira Code', 'Courier New', monospace;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    min-width: 2.75rem;
+    text-align: center;
+}
+
+/* Texto de expiração */
+.timer-text {
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+/* Botão de renovação */
+.timer-renew {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0.25rem;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: inherit;
+    opacity: 0.6;
+    transition: all 0.2s ease;
+    border-radius: 0.25rem;
+}
+
+.timer-renew:hover {
+    opacity: 1;
+    background: rgba(0, 0, 0, 0.05);
+    transform: rotate(-15deg);
+}
+
+.timer-renew:active {
+    transform: rotate(-15deg) scale(0.9);
+}
+
+/* Feedback visual ao renovar */
+.timer-renew.renew-success {
+    animation: renew-pulse 0.6s ease-out;
+}
+
+/* Item do carrinho expirado - efeito grayscale */
+.beach-cart-item.cart-item-expired {
+    opacity: 0.6;
+    filter: grayscale(50%);
+}
+
+.beach-cart-item.cart-item-expired .product-image img {
+    filter: grayscale(100%) opacity(0.5);
+}
+
+/* Aviso de reserva no footer */
+.reservation-warning {
+    margin-bottom: 1rem;
+}
+
+/* ========================================
+   ANIMAÇÕES
+   ======================================== */
+
+/* Pulso - Warning (laranja) */
+@keyframes pulse-warning {
+    0%, 100% {
+        background: rgba(249, 115, 22, 0.12);
+        transform: scale(1);
+    }
+    50% {
+        background: rgba(249, 115, 22, 0.18);
+        transform: scale(1.01);
+    }
+}
+
+/* Pulso - Critical (vermelho) */
+@keyframes pulse-critical {
+    0%, 100% {
+        background: rgba(239, 68, 68, 0.15);
+        transform: scale(1);
+    }
+    50% {
+        background: rgba(239, 68, 68, 0.25);
+        transform: scale(1.02);
+    }
+}
+
+/* Feedback de renovação */
+@keyframes renew-pulse {
+    0% {
+        transform: rotate(0deg) scale(1);
+        opacity: 0.6;
+    }
+    50% {
+        transform: rotate(-30deg) scale(1.2);
+        opacity: 1;
+        background: rgba(34, 197, 94, 0.2);
+    }
+    100% {
+        transform: rotate(0deg) scale(1);
+        opacity: 0.6;
+    }
+}
+
+/* ========================================
+   RESPONSIVIDADE
+   ======================================== */
+
+/* Mobile - ajustar tamanhos */
+@media screen and (max-width: 640px) {
+    .reservation-timer {
+        font-size: 0.75rem;
+        padding: 0.375rem 0.5rem;
+        gap: 0.375rem;
+    }
+    
+    .timer-icon {
+        font-size: 0.875rem;
+    }
+    
+    .timer-label {
+        font-size: 0.7rem;
+    }
+    
+    .timer-countdown {
+        font-size: 0.8rem;
+        min-width: 2.5rem;
+    }
+    
+    .timer-text {
+        font-size: 0.8rem;
+    }
+    
+    .timer-renew {
+        padding: 0.2rem;
+    }
+    
+    .timer-renew svg,
+    .timer-renew i {
+        width: 14px !important;
+        height: 14px !important;
+    }
+}
+
+/* Tablet - tamanhos intermediários */
+@media screen and (min-width: 641px) and (max-width: 1023px) {
+    .reservation-timer {
+        font-size: 0.8rem;
+    }
+    
+    .timer-countdown {
+        font-size: 0.85rem;
+    }
+}
+
+/* Desktop - tamanhos padrão (já definidos acima) */
+
+/* ========================================
+   ESTADOS ADICIONAIS
+   ======================================== */
+
+/* Timer quando mouse está sobre o item do carrinho */
+.beach-cart-item:hover .reservation-timer {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Smooth transition para mudanças de estado */
+.reservation-timer * {
+    transition: all 0.3s ease;
+}
+
+/* Ícone do timer com rotação suave */
+.timer-icon {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.reservation-timer.warning .timer-icon,
+.reservation-timer.critical .timer-icon {
+    animation: icon-shake 0.5s ease-in-out infinite;
+}
+
+@keyframes icon-shake {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-10deg); }
+    75% { transform: rotate(10deg); }
+}
+
+/* Garantir que ícones SVG do Lucide tenham o tamanho correto */
+.timer-renew [data-lucide] {
+    width: 16px;
+    height: 16px;
+}
+
+/* Estado de hover no botão de renovação */
+.timer-renew:hover [data-lucide] {
+    stroke-width: 2.5;
+}
+
+/* Tooltip no hover do botão renovar (opcional) */
+.timer-renew:hover::after {
+    content: attr(title);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 0.625rem;
+    white-space: nowrap;
+    margin-bottom: 0.25rem;
+    pointer-events: none;
+    opacity: 0;
+    animation: tooltip-fade-in 0.2s ease-out forwards;
+}
+
+@keyframes tooltip-fade-in {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+/* ========================================
+   ACESSIBILIDADE
+   ======================================== */
+
+/* Garantir contraste adequado em todos os estados */
+.reservation-timer.active {
+    color: #1e3a8a; /* Azul mais escuro para melhor contraste */
+}
+
+.reservation-timer.warning {
+    color: #c2410c; /* Laranja escuro */
+}
+
+.reservation-timer.critical {
+    color: #991b1b; /* Vermelho escuro */
+}
+
+/* Foco visível para navegação por teclado */
+.timer-renew:focus {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+/* Reduzir animações para usuários que preferem */
+@media (prefers-reduced-motion: reduce) {
+    .reservation-timer,
+    .timer-icon,
+    .timer-renew,
+    .timer-renew [data-lucide] {
+        animation: none !important;
+        transition: none !important;
+    }
+    
+    .timer-renew:hover {
+        transform: none !important;
+    }
+}
+
+/* ========================================
+   MELHORIAS VISUAIS ADICIONAIS
+   ======================================== */
+
+/* Separador visual suave entre itens com timer */
+.beach-cart-item + .beach-cart-item {
+    border-top: 1px solid rgba(139, 115, 85, 0.1);
+    padding-top: 1rem;
+    margin-top: 1rem;
+}
+
+/* Efeito de destaque quando timer está em estado crítico */
+.reservation-timer.critical {
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+/* Badge de "Novo" ou "Renovado" (opcional) */
+.reservation-timer.recently-renewed {
+    position: relative;
+}
+
+.reservation-timer.recently-renewed::before {
+    content: '✓';
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: #10b981;
+    color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    animation: badge-pop 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+@keyframes badge-pop {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Garantir que o layout não quebre em telas muito pequenas */
+@media screen and (max-width: 360px) {
+    .reservation-timer {
+        flex-wrap: wrap;
+        gap: 0.25rem;
+    }
+    
+    .timer-label {
+        width: 100%;
+        font-size: 0.65rem;
+    }
+    
+    .timer-countdown {
+        font-size: 0.75rem;
+    }
+}

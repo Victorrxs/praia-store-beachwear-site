@@ -19,6 +19,22 @@ export default defineConfig(({ mode }) => {
         alias: {
           '@': path.resolve(__dirname, '.'),
         }
+      },
+      build: {
+        rollupOptions: {
+          input: {
+            main: path.resolve(__dirname, 'index.html'),
+            inventoryTypes: path.resolve(__dirname, 'inventory-types.ts'),
+            inventoryStore: path.resolve(__dirname, 'inventory-store.ts'),
+            inventoryUI: path.resolve(__dirname, 'inventory-ui.ts'),
+            inventoryIntegration: path.resolve(__dirname, 'inventory-integration.ts')
+          },
+          output: {
+            entryFileNames: '[name].js',
+            chunkFileNames: '[name].js',
+            assetFileNames: '[name].[ext]'
+          }
+        }
       }
     };
 });

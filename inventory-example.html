@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo - Sistema de Estoque</title>
+    
+    <!-- Estilos do Sistema de Estoque -->
+    <link rel="stylesheet" href="inventory-styles.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f5f3f0;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            margin-bottom: 2rem;
+            color: #1f2937;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 1rem;
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            position: relative;
+            transition: transform 0.2s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        
+        .product-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #e8ceaa 0%, #d4a574 100%);
+            border-radius: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        
+        .product-name {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #1f2937;
+        }
+        
+        .product-price {
+            font-size: 1rem;
+            color: #6b7280;
+            margin-bottom: 1rem;
+        }
+        
+        .add-to-cart-btn {
+            width: 100%;
+            padding: 0.75rem;
+            background: linear-gradient(135deg, #14b8a6 0%, #0d9488 100%);
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .add-to-cart-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(20, 184, 166, 0.3);
+        }
+        
+        .cart-button {
+            position: fixed;
+            top: 2rem;
+            right: 2rem;
+            background: white;
+            border: none;
+            padding: 1rem 1.5rem;
+            border-radius: 9999px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            transition: all 0.2s;
+            z-index: 100;
+        }
+        
+        .cart-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+        }
+        
+        #cart-count {
+            background: #ef4444;
+            color: white;
+            border-radius: 9999px;
+            padding: 0.125rem 0.5rem;
+            font-size: 0.875rem;
+            font-weight: 700;
+            min-width: 24px;
+            text-align: center;
+        }
+        
+        /* Carrinho Sidebar */
+        #cart-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.5);
+            z-index: 999;
+            display: none;
+            transition: opacity 0.3s;
+        }
+        
+        #cart-overlay.is-visible {
+            display: block;
+        }
+        
+        #cart-sidebar {
+            position: fixed;
+            top: 0;
+            right: -500px;
+            width: 100%;
+            max-width: 500px;
+            height: 100vh;
+            background: white;
+            box-shadow: -4px 0 12px rgba(0,0,0,0.1);
+            z-index: 1000;
+            transition: right 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        #cart-sidebar.is-open {
+            right: 0;
+        }
+        
+        .cart-header {
+            padding: 1.5rem;
+            border-bottom: 1px solid #e5e7eb;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .cart-header h2 {
+            font-size: 1.5rem;
+            color: #1f2937;
+        }
+        
+        #close-cart-btn {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #6b7280;
+        }
+        
+        #cart-items-container {
+            flex: 1;
+            overflow-y: auto;
+            padding: 1.5rem;
+        }
+        
+        .cart-footer {
+            padding: 1.5rem;
+            border-top: 1px solid #e5e7eb;
+        }
+        
+        #whatsapp-checkout-btn {
+            width: 100%;
+            padding: 1rem;
+            background: #25d366;
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            transition: all 0.2s;
+        }
+        
+        #whatsapp-checkout-btn:hover {
+            background: #20ba5a;
+            transform: translateY(-2px);
+        }
+        
+        /* Estilos para itens do carrinho */
+        .beach-cart-item {
+            display: flex;
+            gap: 1rem;
+            padding: 1rem;
+            background: #f9fafb;
+            border-radius: 0.75rem;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+        
+        .product-image-container {
+            position: relative;
+        }
+        
+        .product-image-container .product-image {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #e8ceaa 0%, #d4a574 100%);
+            border-radius: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+        }
+        
+        .quantity-badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #3b82f6;
+            color: white;
+            border-radius: 9999px;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+        
+        .product-details {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        
+        .product-controls {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        
+        .remove-btn {
+            padding: 0.5rem;
+            background: #fee2e2;
+            color: #dc2626;
+            border: none;
+            border-radius: 0.375rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .remove-btn:hover {
+            background: #fecaca;
+        }
+        
+        .empty-cart-message {
+            text-align: center;
+            padding: 3rem 1rem;
+            color: #6b7280;
+        }
+        
+        .empty-cart-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        
+        @media (max-width: 640px) {
+            body {
+                padding: 1rem;
+            }
+            
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            #cart-sidebar {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏖️ Loja de Beachwear - Sistema de Estoque com Reserva Temporária</h1>
+        
+        <!-- Botão do Carrinho -->
+        <button class="cart-button" id="shopping-bag-btn">
+            🛒 Carrinho
+            <span id="cart-count"></span>
+        </button>
+        
+        <!-- Grid de Produtos -->
+        <div class="products-grid">
+            <!-- Produto 1 -->
+            <div class="product-card" data-id="b1">
+                <div class="product-image">👙</div>
+                <div class="product-name">Biquíni Tropical</div>
+                <div class="product-price">R$ 129,90</div>
+                <button class="add-to-cart-btn" data-id="b1" data-name="Biquíni Tropical">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+            
+            <!-- Produto 2 -->
+            <div class="product-card" data-id="m1">
+                <div class="product-image">🩱</div>
+                <div class="product-name">Maiô Elegante</div>
+                <div class="product-price">R$ 159,90</div>
+                <button class="add-to-cart-btn" data-id="m1" data-name="Maiô Elegante">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+            
+            <!-- Produto 3 -->
+            <div class="product-card" data-id="b2">
+                <div class="product-image">👙</div>
+                <div class="product-name">Biquíni Verão</div>
+                <div class="product-price">R$ 139,90</div>
+                <button class="add-to-cart-btn" data-id="b2" data-name="Biquíni Verão">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+            
+            <!-- Produto 4 -->
+            <div class="product-card" data-id="s1">
+                <div class="product-image">👗</div>
+                <div class="product-name">Saída de Banho</div>
+                <div class="product-price">R$ 89,90</div>
+                <button class="add-to-cart-btn" data-id="s1" data-name="Saída de Banho">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+        </div>
+        
+        <!-- Instruções -->
+        <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+            <h2 style="margin-bottom: 1rem;">📋 Como Funciona o Sistema de Estoque:</h2>
+            <ul style="list-style-position: inside; color: #374151; line-height: 2;">
+                <li>✅ <strong>Adicione produtos ao carrinho</strong> - Uma reserva de 5 minutos será criada</li>
+                <li>⏱️ <strong>Timer de reserva</strong> - Mostra o tempo restante da sua reserva</li>
+                <li>🔄 <strong>Botão Renovar</strong> - Adicione +5 minutos à reserva antes de expirar</li>
+                <li>⚠️ <strong>Avisos visuais</strong> - Timer fica laranja (< 1 min) e vermelho (< 30 seg)</li>
+                <li>⏰ <strong>Expiração automática</strong> - Após 5 minutos, o estoque é devolvido</li>
+                <li>🔁 <strong>Tentar novamente</strong> - Se expirar, tente reservar novamente</li>
+                <li>📱 <strong>Finalizar compra</strong> - Envia pedido pelo WhatsApp</li>
+            </ul>
+        </div>
+    </div>
+    
+    <!-- Overlay e Sidebar do Carrinho -->
+    <div id="cart-overlay"></div>
+    <div id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Seu Carrinho</h2>
+            <button id="close-cart-btn">✕</button>
+        </div>
+        
+        <div id="cart-items-container">
+            <div class="empty-cart-message">
+                <div class="empty-cart-icon">🏖️</div>
+                <div>Seu carrinho está vazio</div>
+                <div style="font-size: 0.875rem; margin-top: 0.5rem; opacity: 0.7;">
+                    Adicione alguns produtos para começar!
+                </div>
+            </div>
+        </div>
+        
+        <div class="cart-footer">
+            <button id="whatsapp-checkout-btn">
+                📱 Finalizar pelo WhatsApp
+            </button>
+        </div>
+    </div>
+    
+    <!-- Scripts do Sistema de Estoque -->
+    <script type="module">
+        // Importar os módulos TypeScript compilados
+        import './inventory-types.js';
+        import './inventory-store.js';
+        import './inventory-ui.js';
+        import './inventory-integration.js';
+        
+        console.log('✅ Sistema de Estoque carregado!');
+        console.log('🔍 Abra o console e digite "inventoryStore" para inspecionar o estado');
+    </script>
+    
+    <!-- Fallback: Versão JavaScript pura caso TypeScript não compile -->
+    <script>
+        // Esta é uma versão simplificada de fallback
+        // O sistema completo TypeScript deve ser usado em produção
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('🚀 Exemplo do Sistema de Estoque carregado!');
+            
+            // Abrir/Fechar carrinho
+            const cartBtn = document.getElementById('shopping-bag-btn');
+            const overlay = document.getElementById('cart-overlay');
+            const sidebar = document.getElementById('cart-sidebar');
+            const closeBtn = document.getElementById('close-cart-btn');
+            
+            cartBtn?.addEventListener('click', () => {
+                overlay.classList.add('is-visible');
+                sidebar.classList.add('is-open');
+            });
+            
+            const closeCart = () => {
+                overlay.classList.remove('is-visible');
+                sidebar.classList.remove('is-open');
+            };
+            
+            closeBtn?.addEventListener('click', closeCart);
+            overlay?.addEventListener('click', closeCart);
+        });
+    </script>
+</body>
+</html>
