@@ -6,7 +6,7 @@ module.exports = {
       colors: {
         // Ocean & Gold Design System - Náutica de Luxo
         // Fundos e Base
-        'ocean-mist': '#f4f8fb',      // Branco com toque azul - fundo principal
+        'ocean-mist': '#e9f2f9',      // Branco com toque azul - fundo principal
         'ocean-soft': '#e2e9f0',      // Azul acinzentado claro - transições
         
         // Texto e Estrutura

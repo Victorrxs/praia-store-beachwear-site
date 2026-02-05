@@ -28,7 +28,7 @@
           theme: {
             extend: {
               colors: {
-                'ocean-mist': '#f4f8fb',
+                'ocean-mist': '#e9f2f9',
                 'ocean-soft': '#e2e9f0',
                 'ocean-deep': '#0f2a3f',
                 'muted-blue': '#64748b',
@@ -44,7 +44,7 @@
         /* ================================ */
         :root {
             /* Cores de Fundo e Base */
-            --ocean-mist: #f4f8fb;        /* Branco com toque azul - fundo principal */
+            --ocean-mist: #e9f2f9;        /* Branco com toque azul - fundo principal */
             --ocean-soft: #e2e9f0;        /* Azul acinzentado claro - transições e rodapé */
             
             /* Cores de Texto e Estrutura */
@@ -90,7 +90,7 @@
             /* Gradientes Ocean & Gold */
             --gradient-ocean: linear-gradient(135deg, #0f2a3f, #1e3a5f);
             --gradient-gold: linear-gradient(135deg, #c5a065, #d4b896);
-            --gradient-mist: linear-gradient(to bottom, #f4f8fb, #e2e9f0);
+            --gradient-mist: linear-gradient(to bottom, #e9f2f9, #e2e9f0);
             
             /* Sombras Consistentes */
             --shadow-sm: 0 1px 2px 0 rgba(15, 42, 63, 0.1);
@@ -151,12 +151,12 @@
         
         .add-to-cart-btn:hover {
             transform: scale(1.05);
-            box-shadow: 0 0 20px rgba(249, 115, 22, 0.3);
+            box-shadow: 0 0 20px rgba(197, 160, 101, 0.4);
         }
         
         .add-to-cart-btn:active {
             transform: scale(0.95);
-            background: #c2410c !important; /* orange-700 */
+            background: #b89055 !important; /* Noble-gold mais escuro */
         }
         /* Animation Styles */
         .fade-in-up {
@@ -813,8 +813,8 @@
         /* BACKGROUND NOISE - HOMEPAGE ONLY */
         /* ================================ */
         body.home-noise {
-            /* Cor de fundo bege-areia sólida (igual ao bg-bege-claro do projeto) */
-            background-color: #e8ceaa;
+            /* Cor de fundo ocean-mist */
+            background-color: #e9f2f9; /* Ocean-mist */
 
             /* Textura "noise" como SVG embutido. Opacidade levemente aumentada */
             background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiB2aWV3Qm94PSIwIDAgMjAwIDIwMCI+PGZpbHRlciBpZD0ibSI+PGZlVHVyYnVsZW5jZSB0eXBlPSJmcmFjdGFsTm9pc2UiIGJhc2VGcmVxdWVuY3k9IjAuODUiIG51bU9jdGF2ZXM9IjMiIHN0aXRjaFRpbGVzPSJzdGl0Y2giIC8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsdGVyPSJ1cmwoI20pIiBvcGFjaXR5PSIwLjEwIiAvPjwvc3ZnPg==');
@@ -848,7 +848,7 @@
             left: 0;
             width: 40px;
             height: 40px;
-            background: linear-gradient(135deg, var(--primary), var(--accent-orange));
+            background: linear-gradient(135deg, #0f2a3f, #1e3a5f); /* Ocean-deep gradient */
             clip-path: polygon(0 0, 100% 0, 0 100%);
             z-index: 2;
         }
@@ -860,7 +860,7 @@
             right: 0;
             width: 35px;
             height: 35px;
-            background: linear-gradient(135deg, var(--info), var(--info-dark));
+            background: linear-gradient(135deg, #c5a065, #d4b896); /* Noble-gold */
             clip-path: polygon(100% 0, 100% 100%, 0 100%);
             z-index: 2;
         }
@@ -1442,7 +1442,7 @@
                 left: 0 !important;
                 width: 36px !important;
                 height: 36px !important;
-                background: linear-gradient(135deg, var(--primary), var(--accent-orange)) !important;
+                background: linear-gradient(135deg, #0f2a3f, #1e3a5f) !important; /* Ocean-deep */
                 clip-path: polygon(0 0, 100% 0, 0 100%) !important;
                 z-index: 2 !important;
             }
@@ -1454,7 +1454,7 @@
                 right: 0 !important;
                 width: 32px !important;
                 height: 32px !important;
-                background: linear-gradient(135deg, var(--info), var(--info-dark)) !important;
+                background: linear-gradient(135deg, #c5a065, #d4b896) !important; /* Noble-gold */
                 clip-path: polygon(100% 0, 100% 100%, 0 100%) !important;
                 z-index: 2 !important;
             }
@@ -1518,13 +1518,13 @@
             .add-to-cart-btn:active {
                 background: #b89055 !important; /* Noble-gold mais escuro no toque */
                 background-color: #b89055 !important;
-                box-shadow: 0 6px 20px rgba(234, 88, 12, 0.5) !important;
+                box-shadow: 0 6px 20px rgba(184, 144, 85, 0.5) !important;
                 transform: scale(0.98) !important;
             }
             
             .add-to-cart-btn:hover {
-                background: #ea580c !important; /* Laranja mais escuro no hover */
-                background-color: #ea580c !important;
+                background: #d4b896 !important; /* Noble-gold mais claro no hover */
+                background-color: #d4b896 !important;
             }
 
         /* Produtos mobile */
@@ -2015,7 +2015,7 @@
             position: relative;
             width: 100%;
             max-width: 28rem;
-            background: #e8ceaa !important; /* Bege-areia unificado */
+            background: #e9f2f9 !important; /* Ocean-mist */
             border-radius: 1.5rem;
             box-shadow: var(--shadow-xl);
             overflow: hidden;
@@ -4197,9 +4197,9 @@
     </main>
 
     <!-- Footer Info Bar -->
-    <footer class="bg-ocean-soft border-t border-ocean-deep/10">
+    <footer class="bg-var(--surface-white) border-t border-ocean-soft">
         <div class="container mx-auto px-4 py-8">
-            <div class="text-center text-muted-blue text-sm">
+            <div class="text-center text-cinza-areia text-sm">
                 <p>&copy; 2025 Corais Maritimus. Todos os direitos reservados.</p>
             </div>
         </div>
